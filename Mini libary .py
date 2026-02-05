@@ -1,6 +1,6 @@
-1
 
 # Mini Library Management System
+
 # Made for Final Project Submission
 
 # Book data
@@ -67,3 +67,4 @@ while True:
         break
     else:
         print("Invalid choice! Please try again.")
+
